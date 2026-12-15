@@ -11,7 +11,7 @@ what it has been reduced to.
 import os
 
 TEXT = (
-    "Third visit tonight and you've taken nothing. I'm not a fridge "
+    "Third visit tonight, still nothing taken. I'm not a fridge "
     "anymore, I'm a nightlight with snacks. Close me gently, at least."
 )
 LIMIT = 160
